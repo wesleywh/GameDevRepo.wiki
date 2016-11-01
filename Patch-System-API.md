@@ -1,4 +1,10 @@
-####Here is a list available API calls
+####How to use
+> using WesLibraries;
+>
+> PatchSystem patch = new PatchSystem();
+> patch.InitializeVariables();
+
+###Here is a list available API calls
 
 Function | Returns | Description
 --- | --- | ---
