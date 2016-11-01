@@ -1,5 +1,5 @@
 Here is a list available API calls:
 
-<div style="border:1px solid black;">
-InitializeVariables()
-</div>
+Function| Returns | Description
+--- | --- | ---
+InitializeVariables() | nothing | This is used to simply initialize your starting variable to their correct values.
