@@ -1,4 +1,6 @@
-Here is a list available API calls:
+.. tip::
+
+   Here is a list available API calls
 
 Function| Returns | Description
 --- | --- | ---
