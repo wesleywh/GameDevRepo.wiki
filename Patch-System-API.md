@@ -1,6 +1,6 @@
 ####How to use
-`using WesLibraries;`
-`PatchSystem patch = new PatchSystem();`
+`using WesLibraries;`<br/>
+`PatchSystem patch = new PatchSystem();`<br/>
 `patch.InitializeVariables();`
 
 ###Here is a list available API calls
