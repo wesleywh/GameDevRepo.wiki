@@ -14,7 +14,7 @@ To include to your code add the following:
 using GameDevRepo;
 
 PatchSystem patch = new PatchSystem();
-patch.<variable or api
+patch.<variable or api>
 ```
 
 ----
