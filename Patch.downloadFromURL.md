@@ -1,6 +1,6 @@
 #downloadFromURL
 
-public IEnumerator downloadFromURL(string url, string saveLocation, bool unzip=false)
+> public IEnumerator downloadFromURL(string url, string saveLocation, bool unzip=false)
 
 #Parameters
 
