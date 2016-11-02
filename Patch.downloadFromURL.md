@@ -5,6 +5,7 @@
 #Parameters
 
 Type | Name | Description
+---- | ---- | ----
 string | url | The url to a file. EX: "https://www.dropbox.com/s/y1lckubwva024pb/version.txt?dl=1"
 string | saveLocation | Where you want the file from the url to be saved to.
 bool | unzip | If you want the file to be unzipped when it is finished downloading.
