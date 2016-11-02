@@ -16,4 +16,4 @@ Function | Returns | Description
 [generateDeltaFile()](https://github.com/wesleywh/GameDevRepo/wiki/Patch.generateDeltaFile) | "Success" or Error Message | Generates a delta file based of previously generated signature file.
 [applyPatch()](https://github.com/wesleywh/GameDevRepo/wiki/Patch.applyPatch) | "Success" or Error Message | Applies the delta file to a target file. Essentially updating it to the new file. Appends a ".new" to the updated files (does not delete the old file)
 [removeOldFiles()](https://github.com/wesleywh/GameDevRepo/wiki/Patch.removeOldFiles) | "Success" | Removes all *.delta and *.sig files from a directory. Also replaces all files with their similar named *.new files.
-CheckForUpdates() | boolean | Compares a local "version" file with a remote "version" file to see if updates are available.
+[CheckForUpdates()](https://github.com/wesleywh/GameDevRepo/wiki/Patch.CheckForUpdates) | boolean | Compares a local "version" file with a remote "version" file to see if updates are available.
