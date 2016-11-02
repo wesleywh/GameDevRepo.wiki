@@ -1,7 +1,9 @@
 ####How to use
-`using WesLibraries;`<br/>
-`PatchSystem patch = new PatchSystem();`<br/>
-`patch.InitializeVariables();`
+```
+using GameDevRepo;
+PatchSystem patch = new PatchSystem();
+patch.InitializeVariables();
+```
 
 ###Here is a list available API calls
 
