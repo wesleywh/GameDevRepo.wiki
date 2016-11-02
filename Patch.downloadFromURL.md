@@ -20,6 +20,6 @@ Download a file but don't try to unzip it.
 > `using GameDevRepo;`<br/>
 
 > `void Start() {`<br/>
->     `PatchSystem patch = new PatchSystem();`<br/>
->     `patch.downloadFromURL("https://www.dropbox.com/s/y1lckubwva024pb/version.txt?dl=1","C:\version.txt");`<br/>
+> `    PatchSystem patch = new PatchSystem();`<br/>
+> `    patch.downloadFromURL("https://www.dropbox.com/s/y1lckubwva024pb/version.txt?dl=1","C:\version.txt");`<br/>
 > `}`
