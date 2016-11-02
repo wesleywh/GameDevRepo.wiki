@@ -9,7 +9,7 @@ Function | Returns | Description
 --- | --- | ---
 [InitializeVariables()](https://github.com/wesleywh/GameDevRepo/wiki/Patch.InitializeVariables) | nothing | This is used to simply initialize your starting variable to their correct values.
 [downloadFromURL()](https://github.com/wesleywh/GameDevRepo/wiki/Patch.downloadFromURL) | nothing | Downloads contents from a url link to a desired save location.
-getResponseFromURL() | string | This will get the contents from a url and return it as a string.
+[getResponseFromURL()](https://github.com/wesleywh/GameDevRepo/wiki/Patch.getResponseFromURL) | string | This will get the contents from a url and return it as a string.
 GetLocalVersion() | string | Reads your designated local "version" file and returns it's contents.
 generateProjectPatchs() | nothing | Scans project and generates delta files. It optionally will save all files to a desired location.
 generateSignatureFile() | "Success" or Error Message | Generates a "signature" file used to later generate delta files.
