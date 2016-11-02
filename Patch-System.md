@@ -10,9 +10,12 @@ This is written as a namespace exposing certain variables and API.
 To include to your code add the following:
 
 
-`using WesLibraries;`<br/>
-`PatchSystem patch = new PatchSystem();`<br/>
-`patch.<variable or api>`<br/>
+```
+using GameDevRepo;
+
+PatchSystem patch = new PatchSystem();
+patch.<variable or api
+```
 
 ----
 Note: This was originally retrieved from here: https://github.com/OctopusDeploy/Octodiff
