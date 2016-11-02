@@ -17,9 +17,9 @@ This will download a file from a supplied url. It will optionally unzip it for y
 
 Download a file but don't try to unzip it.
 
-> `using GameDevRepo;`
+> `using GameDevRepo;`<br/>
 
-> `void Start() {`
->     `PatchSystem patch = new PatchSystem();`
->     `patch.downloadFromURL("https://www.dropbox.com/s/y1lckubwva024pb/version.txt?dl=1","C:\version.txt");`
+> `void Start() {`<br/>
+>     `PatchSystem patch = new PatchSystem();`<br/>
+>     `patch.downloadFromURL("https://www.dropbox.com/s/y1lckubwva024pb/version.txt?dl=1","C:\version.txt");`<br/>
 > `}`
