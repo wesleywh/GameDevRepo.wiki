@@ -26,8 +26,10 @@ Override Volume | float (0 to 1) | Only works if "Use Override Volume" is enable
 Debug Surface | bool | For debugging. Will log what surface the "Object Height" raycast is hitting.
 Debug Height | bool | For Debugging. Will log the height of the raycast.
 
-3. Setup this how you would like. However it will error out if the raycast fails or the material was not found in the dictionary list.
+Setup this how you would like. However it will error out if the raycast fails or the material was not found in the dictionary list. Below are some pictures of how I set it up:
 
 ![Basic Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/footstepkeyframe1.JPG?raw=true)
 
 ![Basic Dictionary Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/footstepkeyframe2.JPG?raw=true)
+
+Once that is setup go into your animation that you want to play footstep sounds and add the keyframes.
