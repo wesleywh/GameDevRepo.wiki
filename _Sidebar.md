@@ -2,7 +2,7 @@
 
 ###NPC Docs
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
- - [AI Setup](https://github.com/wesleywh/GameDevRepo/wiki/NPC.AISetup#Senses)
+ - [AI Setup](https://github.com/wesleywh/GameDevRepo/wiki/NPC.AISetup)
  - [Animator Setup]()
  - [NPC Object Setup]()
 
