@@ -38,12 +38,8 @@ Once that is setup go into your animation that you want to play footstep sounds 
 2. With the "Animation" tab open select your NPC Object that has your animations attached.
 3. In the "Animation" Tab select your target animation
 4. Go to the exact point in the animation and add a keyframe
-
 ![Add Animation Event](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/addanimationevent.jpg?raw=true)
-
 5. In the dialog box that appears select "PlayFootStepSoundKeyFrame()"
  - If this isn't an option that means that you have added the "FootStepKeyFrame" script incorrectly. 
-
 ![Adding Event Keyframe](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/addanimationevent2.jpg?raw=true)
-
 6. Add as many keyframes that are needed.
