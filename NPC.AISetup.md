@@ -7,11 +7,11 @@ This makes use of the Rain AI system. This will show you how to make use of my a
  [Rain AI Overview](#Overview)
  - [Install Rain AI](#Install)
  - [Setup BasicMind](#Mind)
- - Setup Memory
- - Setup MecanimMotor
- - Setup MecanimAnimator
- - Setup BasicNavigator
- - Setup BasicSenses
+ - [Setup Memory](#Memory)
+ - [Setup MecanimMotor](#Motor)
+ - [Setup MecanimAnimator](#Animator)
+ - [Setup BasicNavigator](#Navigator)
+ - [Setup BasicSenses](#Senses)
 
 ####Rain AI Overview <a name="Overview"></a>
 ***
@@ -63,3 +63,46 @@ Once you have watched these a lot of the following setup will make a lot more se
 5. Setup like the following picture:
 
 ![Basic Mind Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/basicmindsetup.PNG?raw=true)
+
+####Setup BasicMemory<a name="Memory"></a>
+***
+1. Select the AI object
+2. Select the light bulb picture
+3. Add the following:
+
+![Basic Memory Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/basicmemorysetup.JPG?raw=true)
+
+####Setup MecanimMotor <a name="Motor"></a>
+***
+1. Select AI Object
+2. Select the feet icon
+3. Add the following:
+
+![Mecanim Motor Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/mecanimmotorsetup.JPG?raw=true)
+
+####Setup MecanimAnimator <a name="Animator"></a>
+***
+1. Select AI Object
+2. Select the running man icon
+3. Add the following:
+
+![Mecanim Animator Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/mecanimanimatorsetup.JPG?raw=true)
+
+####Setup BasicNavigator <a name="Navigator"></a>
+***
+Nothing is changed here. The defaults will be fine.
+
+####Setup BasicSenses <a name="Senses"></a>
+***
+1. Select AI Object
+2. Select the Eye Icon
+3. All all of the following (order doesn't matter):
+
+![Senses Setup Part 1](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/sensorsetup1.JPG?raw=true)
+
+![Senses Setup Part 2](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/sensorsetup2.JPG?raw=true)
+
+![Senses Setup Part 3](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/sensorsetup3.JPG?raw=true)
+
+***
+Now you should have a complete setup AI Object.
