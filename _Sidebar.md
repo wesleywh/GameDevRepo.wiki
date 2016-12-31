@@ -1,7 +1,7 @@
 [Home](https://github.com/wesleywh/GameDevRepo/wiki)
 
 ###Script Setups
- [Script Setup Overview]()
+ [Script Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Overview)
  - [FootStepKeyFrame]()
 
 ###NPC Docs
