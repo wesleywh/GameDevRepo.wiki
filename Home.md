@@ -2,7 +2,7 @@
 
 ###NPC
 This will discuss how to setup an NPC with the correct scripts, animator tree, rain ai behavior trees etc.
-When complete you should have a fully function NPC that will react to a player.
+When complete you should have a fully functional NPC that will react to a player.
 
 ###Patch System
 This will cover the API that you can use to setup a patching system for you unity game. Everything is written in C#. It will display code examples and how you can use it. This is setup in the same way that the Unity Documentation is setup with links on the api code.
