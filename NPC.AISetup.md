@@ -6,14 +6,14 @@ This makes use of the Rain AI system. This will show you how to make use of my a
 ###Table of Contents
  [Rain AI Overview](#Overview)
  - [Install Rain AI](#Install)
- - Setup BasicMind
+ - [Setup BasicMind](#Mind)
  - Setup Memory
  - Setup MecanimMotor
  - Setup MecanimAnimator
  - Setup BasicNavigator
  - Setup BasicSenses
 
-<a name="Overview"></a>####Rain AI Overview
+####Rain AI Overview <a name="Overview"></a>
 ***
 Rain AI is a Unity Package that will allow you to build AI behavior trees with a nice GUI screen. This requires little to no code experience to complete So that's really nice.
 Rain AI can be found on the Unity Asset Store and its free!:
@@ -38,5 +38,21 @@ Now if your interested in a bit more these will also help you:
 
 Once you have watched these a lot of the following setup will make a lot more sense. However, I do a lot more than what is just mentioned in these videos because these are "basic" and I'm setting things up a bit more advanced.
 
-<a name="Install"></a>####Install-Rain-AI
+####Install Rain AI <a name="Install"></a>
 ***
+1. Download the package from the Unity asset store using the unity editor. 
+2. Import
+ - This will create an "AI" and "RAIN" folders. DON'T DELETE THEM!
+ - It will also add a "RAIN" button on the top of the editor
+3. Select your NPC Object
+4. Open the "RAIN" tab and select Create New > AI
+ - This will add an "AI" to your selected NPC Object
+5. Select your player
+6. Open the "RAIN" tab and select Create New > Entity
+ - This will add an "Entity" object to your player
+
+####Setup BasicMind <a name="Mind"></a>
+***
+1. On your NPC Object Select the "AI" game object.
+2. If not already selected, select the head picture.
+3. This is where
