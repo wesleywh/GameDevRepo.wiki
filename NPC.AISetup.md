@@ -44,6 +44,9 @@ Once you have watched these a lot of the following setup will make a lot more se
 2. Import
  - This will create an "AI" and "RAIN" folders. DON'T DELETE THEM!
  - It will also add a "RAIN" button on the top of the editor
+
+![Added RAIN button](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/rainbuttonadded.PNG?raw=true)
+
 3. Select your NPC Object
 4. Open the "RAIN" tab and select Create New > AI
  - This will add an "AI" to your selected NPC Object
@@ -57,4 +60,6 @@ Once you have watched these a lot of the following setup will make a lot more se
 2. If not already selected, select the head picture.
 3. Select the gear icon and select Import XML
 4. Import all of the behavior trees included in this github repo
-5. Setup like the following picture
+5. Setup like the following picture:
+
+![Basic Mind Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/basicmindsetup.PNG?raw=true)
