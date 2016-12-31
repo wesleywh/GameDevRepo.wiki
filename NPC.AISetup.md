@@ -4,8 +4,8 @@ This makes use of the Rain AI system. This will show you how to make use of my a
 ***
 
 ####Table of Contents
-[Rain AI Overview](#####Rain AI Overview)
- - Install Rain AI
+ [Rain AI Overview](#####Rain AI Overview)
+ - [Install Rain AI](#####Rain AI Overview)
  - Setup BasicMind
  - Setup Memory
  - Setup MecanimMotor
@@ -13,7 +13,7 @@ This makes use of the Rain AI system. This will show you how to make use of my a
  - Setup BasicNavigator
  - Setup BasicSenses
 
-#####[Rain AI Overview](#####Rain AI Overview)
+#####Rain AI Overview
 ***
 Rain AI is a Unity Package that will allow you to build AI behavior trees with a nice GUI screen. This requires little to no code experience to complete So that's really nice.
 Rain AI can be found on the Unity Asset Store and its free!:
@@ -37,3 +37,6 @@ Now if your interested in a bit more these will also help you:
  - (Mecanim Start 02) [https://www.youtube.com/watch?v=b_4yMWWHyW0](https://www.youtube.com/watch?v=b_4yMWWHyW0)
 
 Once you have watched these a lot of the following setup will make a lot more sense. However, I do a lot more than what is just mentioned in these videos because these are "basic" and I'm setting things up a bit more advanced.
+
+#####Install Rain AI
+***
