@@ -21,7 +21,7 @@ Material List | Dict List | Dictionary of material names and sound and volume op
 Object Height | Float | Raycast to ground. If hit during keyframe, play the materials sound.
 Position Adjustment | Vector3 | Start the "Object Height" Raycast from this position
 Audio Source | Audio Source | What Audio Source the footstep sounds will be played from.
-Use Override Volume | bool | Force the footstep sound be play at the "Override Volume" level for all sounds
+Use Override Volume | bool | Force the footstep sound be play at the "Override Volume" level for all sounds. If not enabled it will use the volume specified in the Material List
 Override Volume | float (0 to 1) | Only works if "Use Override Volume" is enabled. Sound level to play footstep sounds.
 Debug Surface | bool | For debugging. Will log what surface the "Object Height" raycast is hitting.
 Debug Height | bool | For Debugging. Will log the height of the raycast.
