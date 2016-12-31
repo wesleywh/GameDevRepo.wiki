@@ -12,6 +12,7 @@ Place this on the root of an object that needs to have it's keyframe access this
 ***
 1. Place this script on the root of your gameobject.
 2. Here are the following options
+
 Inspector Param | Type | Description
 --- | --- | ---
 Use Terrain | bool | Trigger on to only play sounds if on a terrain. Otherwise use both object and terrain.
@@ -27,5 +28,6 @@ Debug Height | bool | For Debugging. Will log the height of the raycast.
 
 3. Setup this how you would like. However it will error out if the raycast fails or the material was not found in the dictionary list.
 
+![Basic Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/footstepkeyframe1.JPG?raw=true)
 
-
+![Basic Dictionary Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/footstepkeyframe2.JPG?raw=true)
