@@ -5,7 +5,11 @@ This setup is very easy, only requiring really one script. Add the following com
 - Animator
 - Audio Source
 - FootStepKeyFrame (Script found here: [Github Script Link](https://github.com/wesleywh/GameDevRepo/blob/master/Scripts/Player%20%26%20NPC/FootStepKeyFrame.cs))
+  - Its important to note that this requires additional setup. Look under Script Setup > FootStepKeyFrame.
 - Rigidbody
+  - You need to "Freeze Position" X and Z
+  - You need to "Freeze Rotation" X and Z
+  - Use Gravity
 - Capsule Collider
 
 ![NPC Object Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/npcobjectsetup.JPG?raw=true)
