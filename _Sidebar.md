@@ -1,5 +1,9 @@
 [Home](https://github.com/wesleywh/GameDevRepo/wiki)
 
+###Script Setups
+ [Script Setup Overview]()
+ - [FootStepKeyFrame]()
+
 ###NPC Docs
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
  - [AI Setup](https://github.com/wesleywh/GameDevRepo/wiki/NPC.AISetup)
