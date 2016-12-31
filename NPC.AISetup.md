@@ -1,10 +1,10 @@
-###NPC
-####AI Setup
+###NPC - AI Setup
 ***
 This makes use of the Rain AI system. This will show you how to make use of my already made AI behavior trees to setup a fully functional AI system. The animations will not work if your animator behavior tree doesn't have the correct variables setup in the correct way.
+***
 
 ####Table of Contents
- Rain AI Overview
+[Rain AI Overview](#####Rain AI Overview)
  - Install Rain AI
  - Setup BasicMind
  - Setup Memory
@@ -13,7 +13,7 @@ This makes use of the Rain AI system. This will show you how to make use of my a
  - Setup BasicNavigator
  - Setup BasicSenses
 
-#####Rain AI Overview
+#####[Rain AI Overview](#####Rain AI Overview)
 ***
 Rain AI is a Unity Package that will allow you to build AI behavior trees with a nice GUI screen. This requires little to no code experience to complete So that's really nice.
 Rain AI can be found on the Unity Asset Store and its free!:
