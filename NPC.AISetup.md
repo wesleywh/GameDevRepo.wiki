@@ -55,4 +55,6 @@ Once you have watched these a lot of the following setup will make a lot more se
 ***
 1. On your NPC Object Select the "AI" game object.
 2. If not already selected, select the head picture.
-3. This is where
+3. Select the gear icon and select Import XML
+4. Import all of the behavior trees included in this github repo
+5. Setup like the following picture
