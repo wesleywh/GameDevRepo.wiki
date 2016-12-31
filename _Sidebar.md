@@ -4,7 +4,7 @@
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
  - [AI Setup](https://github.com/wesleywh/GameDevRepo/wiki/NPC.AISetup)
  - [Animator Setup](https://github.com/wesleywh/GameDevRepo/wiki/NPC.AnimatorSetup)
- - [NPC Object Setup]()
+ - [NPC Object Setup](https://github.com/wesleywh/GameDevRepo/wiki/NPC.ObjectSetup)
 
 ###Patch System Docs
  [Patch System Overview](https://github.com/wesleywh/GameDevRepo/wiki/Patch-System)
