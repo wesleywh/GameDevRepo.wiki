@@ -33,6 +33,7 @@ Setup this how you would like. However it will error out if the raycast fails or
 ![Basic Dictionary Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/footstepkeyframe2.JPG?raw=true)
 
 Once that is setup go into your animation that you want to play footstep sounds and add the keyframes.
+
 1. In Unity Click the Window Tab > Animation
 2. With the "Animation" tab open select your NPC Object that has your animations attached.
 3. In the "Animation" Tab select your target animation
