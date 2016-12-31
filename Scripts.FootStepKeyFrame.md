@@ -1,5 +1,4 @@
 ##Scripts - FootStepKeyFrame
-***
 
 ###What does this do?
 ***
