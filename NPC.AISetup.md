@@ -4,8 +4,8 @@ This makes use of the Rain AI system. This will show you how to make use of my a
 ***
 
 ###Table of Contents
- [Rain AI Overview](#####Rain-AI-Overview)
- - [Install Rain AI](#####Install-Rain-AI)
+ [Rain AI Overview](####Rain-AI-Overview)
+ - [Install Rain AI](####Install-Rain-AI)
  - Setup BasicMind
  - Setup Memory
  - Setup MecanimMotor
