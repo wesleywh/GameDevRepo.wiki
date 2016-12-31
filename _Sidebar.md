@@ -1,6 +1,6 @@
 [Home](https://github.com/wesleywh/GameDevRepo/wiki)
 
-###Script Docs
+###Scripts Docs
  [Script Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Overview)
  - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
 
