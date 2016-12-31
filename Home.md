@@ -2,6 +2,9 @@
 
 Please note that this wiki documentation is not done and is currently a work in progress.
 
+###Scripts
+This will tell you how to setup certain scripts, what/who they're used for, and what the scripts are designed to do. Simply find the script name that you want to learn how to use on the side bar and click the link to be taken to the documentation. If it isn't on the side bar then documentation hasn't been made for it yet.... sorry.
+
 ###NPC
 This will discuss how to setup an NPC with the correct scripts, animator tree, rain ai behavior trees etc.
 When complete you should have a fully functional NPC that will react to a player.
