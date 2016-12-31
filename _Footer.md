@@ -7,3 +7,5 @@ delta patches: https://github.com/OctopusDeploy/Octodiff
 Tuples In Unity: https://gist.github.com/michaelbartnett/5652076
 
 Octodiff: https://github.com/OctopusDeploy/Octodiff
+
+Input Manager: https://github.com/daemon3000/InputManager
