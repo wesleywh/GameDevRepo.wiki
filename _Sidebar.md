@@ -17,4 +17,4 @@
 ###Scripts Docs
  [Script Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Overview)
  - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
- - [BreathingController]()
+ - [BreathingController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.BreathingController)
