@@ -33,12 +33,12 @@ Important notes about this object:
 **Layer**:UI
 
 It uses the following scripts. Click the links for more information about each of them or look in the Script Docs:
-- [UISounds]()
-- [QualityOptions]()
-- [ReassignButton]()
-- [ExitGame]()
-- [LoadOrSaveGame]()
-- [DontDestroy]()
-- [PlayerDeath]()
+- [UISounds](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UISounds)
+- [QualityOptions](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.QualityOptions)
+- [ReassignButton](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ReassignButton)
+- [ExitGame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ExitGame)
+- [LoadOrSaveGame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.LoadOrSaveGame)
+- [DontDestroy](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.DontDestroy)
+- [PlayerDeath](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.PlayerDeath)
 
 ![](http://i.imgur.com/o2p9Rz8.jpg)
