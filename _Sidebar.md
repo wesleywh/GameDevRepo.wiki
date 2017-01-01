@@ -27,4 +27,4 @@
  - [CameraShake](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.CameraShake)
  - [CameraMotionBlur](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.CameraMotionBlur)
  - [Antialiasing](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Antialiasing)
- - [SunShafts]()
+ - [SunShafts](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.SunShafts)
