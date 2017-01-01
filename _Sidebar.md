@@ -34,3 +34,4 @@
  - [UISounds](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UISounds)
  - [QualityOptions](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.QualityOptions)
  - [ReassignButton](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ReassignButton)
+ - [ExitGame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ExitGame)
