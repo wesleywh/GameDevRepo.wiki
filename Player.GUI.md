@@ -10,6 +10,9 @@ This process is quite lengthy but when complete should have the following:
 - Health Bar
 - Incontestables Screen
 
+GUI Button Layout:
+![](http://i.giphy.com/ac8XdbHezY18Y.gif)
+
 ###Table of Contents
 - [Hierarchy Setup](#Object)
   - [Root Object Setup(GUI)](#GUI)
