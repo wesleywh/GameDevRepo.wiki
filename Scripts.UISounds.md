@@ -1,5 +1,13 @@
 ##Scripts - UISounds
 
+###What does this do?
+***
+Plays sounds when mouse clicks, hovers, or exit UI elements.
+
+###Who/What is this for?
+***
+This is for the GUI Object only.
+
 ###Setup
 ***
 ![](http://i.imgur.com/HOejajC.jpg)
