@@ -10,5 +10,9 @@ This process is quite lengthy but when complete should have the following:
 - Health Bar
 - Incontestables Screen
 
-Table of Contents
+###Table of Contents
 - [Object Setup](#Object)
+
+####Object Setup <a name="Object"></a>
+***
+![](http://i.imgur.com/Ms3rHlk.jpg)
