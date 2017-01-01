@@ -45,7 +45,7 @@ Once you have watched these a lot of the following setup will make a lot more se
  - This will create an "AI" and "RAIN" folders. DON'T DELETE THEM!
  - It will also add a "RAIN" button on the top of the editor
 
-![Added RAIN button](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/rainbuttonadded.PNG?raw=true)
+![Added RAIN button](http://i.imgur.com/5h7WJoe.png)
 
 3. Select your NPC Object
 4. Open the "RAIN" tab and select Create New > AI
@@ -62,7 +62,7 @@ Once you have watched these a lot of the following setup will make a lot more se
 4. Import all of the behavior trees included in this github repo
 5. Setup like the following picture:
 
-![Basic Mind Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/basicmindsetup.PNG?raw=true)
+![Basic Mind Setup](http://i.imgur.com/HJ02ssB.png)
 
 ####Setup BasicMemory<a name="Memory"></a>
 ***
@@ -70,7 +70,7 @@ Once you have watched these a lot of the following setup will make a lot more se
 2. Select the light bulb picture
 3. Add the following:
 
-![Basic Memory Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/basicmemorysetup.JPG?raw=true)
+![Basic Memory Setup](http://i.imgur.com/16yaW19.jpg)
 
 ####Setup MecanimMotor <a name="Motor"></a>
 ***
@@ -78,7 +78,7 @@ Once you have watched these a lot of the following setup will make a lot more se
 2. Select the feet icon
 3. Add the following:
 
-![Mecanim Motor Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/mecanimmotorsetup.JPG?raw=true)
+![Mecanim Motor Setup](http://i.imgur.com/0xcZWyQ.jpg)
 
 ####Setup MecanimAnimator <a name="Animator"></a>
 ***
@@ -86,7 +86,7 @@ Once you have watched these a lot of the following setup will make a lot more se
 2. Select the running man icon
 3. Add the following:
 
-![Mecanim Animator Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/mecanimanimatorsetup.JPG?raw=true)
+![Mecanim Animator Setup](http://i.imgur.com/WEcmqZY.jpg)
 
 ####Setup BasicNavigator <a name="Navigator"></a>
 ***
@@ -98,11 +98,11 @@ Nothing is changed here. The defaults will be fine.
 2. Select the Eye Icon
 3. All all of the following (order doesn't matter):
 
-![Senses Setup Part 1](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/sensorsetup1.JPG?raw=true)
+![Senses Setup Part 1](http://i.imgur.com/9SveuLK.jpg)
 
-![Senses Setup Part 2](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/sensorsetup2.JPG?raw=true)
+![Senses Setup Part 2](http://i.imgur.com/sUvxkg4.jpg)
 
-![Senses Setup Part 3](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/sensorsetup3.JPG?raw=true)
+![Senses Setup Part 3](http://i.imgur.com/J8uSDqt.jpg)
 
 ***
 Now you should have a complete setup AI Object.
