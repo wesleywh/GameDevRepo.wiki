@@ -33,12 +33,12 @@ Root Object setup (According to the picture example this is "FPSArmsOnly"):
 To get an example of what each of these scripts do be sure to look in the scripts docs or follow these links:
 
 - [Animator Setup]()
-- [Breathing Controller]()
-- [Health]()
-- [Mouse Look]()
-- [Movement Controller]()
+- [Breathing Controller](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.BreathingController)
+- [Health](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Health)
+- [Mouse Look](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.MouseLook)
+- [Movement Controller](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Movement)
 - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
-- [AnimController]()
+- [AnimController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.AnimController)
 
 ####Shadow Object Setup <a name="Shadow"></a>
 ***
@@ -75,8 +75,8 @@ Flashlight Object:
 ![FlashLight Object](http://i.imgur.com/SlYnAfq.jpg)
 
 For specific setups and how to use each script follow the links or look in the Scripts Docs.
-- [HeadBobber]()
-- [MouseLook]()
+- [HeadBobber](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.HeadBobber)
+- [MouseLook](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.MouseLook)
 - [FlashLight]()
 - [CameraShake]()
 - [CameraController]()
