@@ -23,6 +23,8 @@ To make the shadow effect you need to go to the mesh renderer on the gameobject 
 ***
 ![Root Setup](http://i.imgur.com/MGqBqHa.jpg)
 
+![Health & Breathing Setup](http://i.imgur.com/SWdrtap.jpg)
+
 ####Shadow Object Setup <a name="Shadow"></a>
 ***
 ![Shadow Setup](http://i.imgur.com/g2fqiMv.jpg)
