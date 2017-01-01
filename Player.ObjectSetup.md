@@ -21,11 +21,18 @@ To make the shadow effect you need to go to the mesh renderer on the gameobject 
 
 ####Root Object Setup <a name="Root"></a>
 ***
+Root Object setup (According to the picture example this is "FPSArmsOnly"):
 ![Root Setup](http://i.imgur.com/MGqBqHa.jpg)
 
-![Health & Breathing Setup](http://i.imgur.com/SWdrtap.jpg)
-![Root Setup 2](http://i.imgur.com/k48hBWw.jpg)
-![Movement Setup](http://i.imgur.com/bxXmz7k.jpg)
+To get an example of what each of these scripts do be sure to look in the scripts docs or follow these links:
+
+- [Animator Setup]()
+- [Breathing Controller]()
+- [Health]()
+- [Mouse Look]()
+- [Movement Controller]()
+- [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
+- [AnimController]()
 
 ####Shadow Object Setup <a name="Shadow"></a>
 ***
