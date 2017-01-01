@@ -7,3 +7,11 @@ Base Layer Setup:
 Movement State Setup:
 
 ![](http://i.imgur.com/0764oE4.jpg)
+
+Climbing State Setup:
+
+![](http://i.imgur.com/ihpwu0w.jpg)
+
+Wall Movement State Setup:
+
+![](http://i.imgur.com/ratY8H4.jpg)
