@@ -25,3 +25,4 @@
  - [HeadBobber](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.HeadBobber)
  - [FlashLight](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Flashlight)
  - [CameraShake](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.CameraShake)
+ - [CameraMotionBlur](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.CameraMotionBlur)
