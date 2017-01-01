@@ -34,7 +34,7 @@ Root Object setup (According to the picture example this is "FPSArmsOnly"):
 
 To get an example of what each of these scripts do be sure to look in the scripts docs or follow these links:
 
-- [Animator Setup]()
+- [Animator Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.AnimatorSetup)
 - [Breathing Controller](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.BreathingController)
 - [Health](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Health)
 - [Mouse Look](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.MouseLook)
@@ -47,7 +47,7 @@ To get an example of what each of these scripts do be sure to look in the script
 ![Shadow Setup](http://i.imgur.com/g2fqiMv.jpg)
 
 For example setups and in-depth details about these scripts follow the links or look at the Script Docs.
-- [Animator Setup]()
+- [Animator Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.AnimatorSetup)
 - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
 
 ####Camera Object Setup <a name="Camera"></a>
