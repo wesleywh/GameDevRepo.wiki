@@ -50,9 +50,37 @@ For example setups and in-depth details about these scripts follow the links or 
 
 ####Camera Object Setup <a name="Camera"></a>
 ***
+Camera Hierarchy
 
-![Camera Object Setup](http://i.imgur.com/lyAv3l8.jpg)
+![Camera Hierarchy](http://i.imgur.com/QseyWrn.jpg)
+
+Root Camera Object setup
+
+![Root Camera Object Setup](http://i.imgur.com/lyAv3l8.jpg)
+
+You really only need 2 child objects of the Camera Object. One should be for the actual camera and another for the flashlight.
+
+Child Camera Object (Object that holds the camera):
+
+![Child Camera Object](http://i.imgur.com/tmgV0bh.jpg)
+
+This also has a custom Animation object (completely optional). This is to produce a slight camera sway that gives a bit more life to your camera. 
+
+![Animation Setup](http://i.imgur.com/lxRlNMx.jpg)
+
+This is important to note that this is using the Legacy system. Basically this is an animation that I made myself. This is simple to make and I leave this to your discretion. 
+
+Flashlight Object:
+
+![FlashLight Object](http://i.imgur.com/SlYnAfq.jpg)
 
 For specific setups and how to use each script follow the links or look in the Scripts Docs.
 - [HeadBobber]()
 - [MouseLook]()
+- [FlashLight]()
+- [CameraShake]()
+- [CameraController]()
+- [CameraMotionBlur]()
+- [Antialiasing]()
+- [SunShafts]()
+- [VignetteAndChromaticAberration]()
