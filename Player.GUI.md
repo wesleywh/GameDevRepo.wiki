@@ -12,7 +12,7 @@ This process is quite lengthy but when complete should have the following:
 
 ###Table of Contents
 - [Hierarchy Setup](#Object)
-
+- [Root Object Setup(GUI)](#GUI)
 ####Hierarchy Setup <a name="Object"></a>
 ***
 1. Open the Prefabs > Core folder
@@ -23,3 +23,22 @@ This process is quite lengthy but when complete should have the following:
 If done correctly you should have a prefab with a bunch of broken links but its hierarchy setup like the following:
 
 ![](http://i.imgur.com/Ms3rHlk.jpg)
+
+####Root Object Setup(GUI) <a name="GUI"></a>
+***
+Important notes about this object:
+
+**Tag**:GUIParent
+
+**Layer**:UI
+
+It uses the following scripts. Click the links for more information about each of them or look in the Script Docs:
+- [UISounds]()
+- [QualityOptions]()
+- [ReassignButton]()
+- [ExitGame]()
+- [LoadOrSaveGame]()
+- [DontDestroy]()
+- [PlayerDeath]()
+
+![](http://i.imgur.com/o2p9Rz8.jpg)
