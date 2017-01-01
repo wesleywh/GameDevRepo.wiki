@@ -1,8 +1,7 @@
 [Home](https://github.com/wesleywh/GameDevRepo/wiki)
 
-###Scripts Docs
- [Script Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Overview)
- - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
+###Player Setup Docs
+ [Player Setup Overview]()
 
 ###NPC Docs
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
@@ -13,3 +12,7 @@
 ###Patch System Docs
  [Patch System Overview](https://github.com/wesleywh/GameDevRepo/wiki/Patch-System)
  - [API] (https://github.com/wesleywh/GameDevRepo/wiki/Patch-System-API)
+
+###Scripts Docs
+ [Script Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Overview)
+ - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
