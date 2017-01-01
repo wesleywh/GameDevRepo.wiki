@@ -12,4 +12,4 @@ This setup is very easy, only requiring really one script. Add the following com
   - Use Gravity
 - Capsule Collider
 
-![NPC Object Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/AI/npcobjectsetup.JPG?raw=true)
+![NPC Object Setup](http://i.imgur.com/GwqTsK3.jpg)
