@@ -85,10 +85,10 @@ Flashlight Object:
 For specific setups and how to use each script follow the links or look in the Scripts Docs.
 - [HeadBobber](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.HeadBobber)
 - [MouseLook](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.MouseLook)
-- [FlashLight]()
-- [CameraShake]()
-- [CameraController]()
-- [CameraMotionBlur]()
-- [Antialiasing]()
-- [SunShafts]()
-- [VignetteAndChromaticAberration]()
+- [FlashLight](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Flashlight)
+- [CameraShake](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.CameraShake)
+- CameraController - Legacy. No Longer needed.
+- [CameraMotionBlur](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.CameraMotionBlur)
+- [Antialiasing](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Antialiasing)
+- [SunShafts](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.SunShafts)
+- [VignetteAndChromaticAberration](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.VignetteAndChromaticAberration)
