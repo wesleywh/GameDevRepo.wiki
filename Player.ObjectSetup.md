@@ -11,3 +11,11 @@ The "arms" should be the root gameobject:
 To make the shadow effect you need to go to the mesh renderer on the gameobject and select "Shadows Only".
 
 ![Shadows Only](http://i.imgur.com/p2tqSUD.jpg)
+
+####Root Object Setup
+***
+![Root Setup](http://i.imgur.com/MGqBqHa.jpg)
+
+####Shadow Object Setup
+***
+![Shadow Setup](http://i.imgur.com/g2fqiMv.jpg)
