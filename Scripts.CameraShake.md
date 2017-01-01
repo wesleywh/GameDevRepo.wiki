@@ -2,7 +2,7 @@
 
 ###What does this do?
 ***
-Shakes the camera when the function is triggered.
+Shakes the camera when the functions "ShakeCamera()" or "ShakeCamera(amount, duration)" is triggered.
 
 ###Who/What is this for?
 ***
