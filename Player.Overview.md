@@ -5,6 +5,7 @@ There is a bunch of technical setup for the player with a lot of complicated cod
 Custom Inventory System:
 
 ![Inventory](http://i.giphy.com/5tHYHg23yEnrq.gif)
+![](http://i.giphy.com/5tHYHg23yEnrq.gif)
 
 Movement System:
 
