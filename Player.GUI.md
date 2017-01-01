@@ -10,8 +10,17 @@ This process is quite lengthy but when complete should have the following:
 - Health Bar
 - Incontestables Screen
 
-GUI Button Layout:
+GUI Button Layout Selection:
+
 ![](http://i.giphy.com/ac8XdbHezY18Y.gif)
+
+GUI Resolution and Quality Options:
+
+![](http://i.giphy.com/Rpziztm5CaehW.gif)
+
+GUI Mouse Options & Load Game:
+
+![](http://i.giphy.com/rgcP1IA8WtKr6.gif)
 
 ###Table of Contents
 - [Hierarchy Setup](#Object)
