@@ -21,4 +21,4 @@
  - [Health](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Health)
  - [MouseLook](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.MouseLook)
  - [MovementController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Movement)
- - [AnimController]()
+ - [AnimController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.AnimController)
