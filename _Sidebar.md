@@ -36,3 +36,4 @@
  - [ReassignButton](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ReassignButton)
  - [ExitGame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ExitGame)
  - [LoadOrSaveGame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.LoadOrSaveGame)
+ - [DontDestroy](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.DontDestroy)
