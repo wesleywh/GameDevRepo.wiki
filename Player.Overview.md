@@ -4,11 +4,11 @@ There is a bunch of technical setup for the player with a lot of complicated cod
 
 Custom Inventory System:
 
-![](http://i.giphy.com/5tHYHg23yEnrq.gif)
+![Inventory](http://i.giphy.com/5tHYHg23yEnrq.gif)
 
 Movement System:
 
-![](http://i.giphy.com/YrwJ2dpd4xbXO.gif)
+![Movement](http://i.giphy.com/YrwJ2dpd4xbXO.gif)
 
 Item Usage and Health System:
 
