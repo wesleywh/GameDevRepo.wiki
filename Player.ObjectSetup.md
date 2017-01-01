@@ -2,7 +2,7 @@
 ***
 
 ###Table of Contents
- - [Rain AI Overview](#Overview)
+ - [Overview](#Overview)
  - [Root Object Setup](#Root)
  - [Shadow Object Setup](#Shadow)
  - [Camera Object Setup](#Camera)
