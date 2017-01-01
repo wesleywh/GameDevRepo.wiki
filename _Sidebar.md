@@ -18,3 +18,4 @@
  [Script Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Overview)
  - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
  - [BreathingController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.BreathingController)
+ - [Health](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Health)
