@@ -28,9 +28,9 @@ Debug Height | bool | For Debugging. Will log the height of the raycast.
 
 Setup this how you would like. However it will error out if the raycast fails or the material was not found in the dictionary list. Below are some pictures of how I set it up:
 
-![Basic Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/footstepkeyframe1.JPG?raw=true)
+![Basic Setup](http://i.imgur.com/xrVdqdh.jpg)
 
-![Basic Dictionary Setup](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/footstepkeyframe2.JPG?raw=true)
+![Basic Dictionary Setup](http://i.imgur.com/TNCayNO.jpg)
 
 Once that is setup go into your animation that you want to play footstep sounds and add the keyframes.
 
@@ -38,8 +38,8 @@ Once that is setup go into your animation that you want to play footstep sounds 
 2. With the "Animation" tab open select your NPC Object that has your animations attached.
 3. In the "Animation" Tab select your target animation
 4. Go to the exact point in the animation and add a keyframe
-![Add Animation Event](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/addanimationevent.jpg?raw=true)
+![Add Animation Event](http://i.imgur.com/uIY1GSg.jpg)
 5. In the dialog box that appears select "PlayFootStepSoundKeyFrame()"
  - If this isn't an option that means that you have added the "FootStepKeyFrame" script incorrectly. 
-![Adding Event Keyframe](https://github.com/wesleywh/GameDevRepo/blob/master/Wiki%20Documentation/Scripts/addanimationevent2.jpg?raw=true)
+![Adding Event Keyframe](http://i.imgur.com/Ob8b8Mg.jpg)
 6. Add as many keyframes that are needed.
