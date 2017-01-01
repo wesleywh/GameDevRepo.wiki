@@ -4,7 +4,7 @@
  [Player Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Player.Overview)
  - [Object Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.ObjectSetup)
  - [Animator Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.AnimatorSetup)
- - [GUI Setup]()
+ - [GUI Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.GUI)
 
 ###NPC Docs
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
