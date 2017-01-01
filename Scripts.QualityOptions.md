@@ -1,5 +1,13 @@
 ##Scripts - QualityOptions
 
+###What does this do?
+***
+Hides/Displays the current quality selection of the game. Also changes game settings based on the quality selected.
+
+###Who/What is this for?
+***
+This is for the GUI root object only.
+
 ###Setup
 ***
 ![](http://i.imgur.com/MeF4SF9.jpg)
