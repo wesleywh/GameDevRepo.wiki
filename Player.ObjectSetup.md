@@ -27,6 +27,8 @@ To make the shadow effect you need to go to the mesh renderer on the gameobject 
 
 ####Root Object Setup <a name="Root"></a>
 ***
+**Tag**: Player
+
 Root Object setup (According to the picture example this is "FPSArmsOnly"):
 ![Root Setup](http://i.imgur.com/MGqBqHa.jpg)
 
@@ -56,11 +58,15 @@ Camera Hierarchy
 
 Root Camera Object setup
 
+**Tag**: CameraHolder
+
 ![Root Camera Object Setup](http://i.imgur.com/lyAv3l8.jpg)
 
 You really only need 2 child objects of the Camera Object. One should be for the actual camera and another for the flashlight.
 
 Child Camera Object (Object that holds the camera):
+
+**Tag**: PlayerCamera
 
 ![Child Camera Object](http://i.imgur.com/tmgV0bh.jpg)
 
@@ -71,6 +77,8 @@ This also has a custom Animation object (completely optional). This is to produc
 This is important to note that this is using the Legacy system. Basically this is an animation that I made myself. This is simple to make and I leave this to your discretion. 
 
 Flashlight Object:
+
+**Tag**: PlayerFlashlight
 
 ![FlashLight Object](http://i.imgur.com/SlYnAfq.jpg)
 
