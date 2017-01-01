@@ -12,7 +12,19 @@ This process is quite lengthy but when complete should have the following:
 
 ###Table of Contents
 - [Hierarchy Setup](#Object)
-- [Root Object Setup(GUI)](#GUI)
+  - [Root Object Setup(GUI)](#GUI)
+  - [HealthBar](#Health)
+  - [Inventory](#Inventory)
+  - [ObjectivesList](#Objectives)
+  - [PopUpText](#Popup)
+  - [Conditionals](#Conditional)
+  - [Menu](#Menu)
+  - [LoadingScreen](#Loading)
+  - [PuzzleLockUI](#Puzzle)
+  - [DeathLoadGameScreen](#DeathScreen)
+  - [PlayerDeathScreen](#PlayerDeadScreen)
+  - [QuitScreen](#Quit)
+
 ####Hierarchy Setup <a name="Object"></a>
 ***
 1. Open the Prefabs > Core folder
