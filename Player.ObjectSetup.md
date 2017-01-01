@@ -13,6 +13,10 @@ The "arms" should be the root gameobject:
 
 ![Hierarchy](http://i.imgur.com/LOGppUM.jpg)
 
+- FPSArmsOnly = "Root Object"
+- CameraHolder = "Camera Object"
+- PlayerShadow = "Shadow Object"
+
 ![Visual Setup](http://i.imgur.com/jQx4FLz.jpg)
 
 To make the shadow effect you need to go to the mesh renderer on the gameobject and select "Shadows Only".
@@ -37,3 +41,7 @@ To get an example of what each of these scripts do be sure to look in the script
 ####Shadow Object Setup <a name="Shadow"></a>
 ***
 ![Shadow Setup](http://i.imgur.com/g2fqiMv.jpg)
+
+For example setups and in-depth details about these scripts follow the links or look at the Script Docs.
+- [Animator Setup]()
+- [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
