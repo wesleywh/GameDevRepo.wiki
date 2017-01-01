@@ -10,7 +10,9 @@ Player object only.
 
 ###Setup
 ***
-Example Setup (bad example... nothing is enabled):
+Example Setup:
+
+(Note: This example is counting on you using "ShakeCamera(amount, duration)" function. If you don't want to supply values have them already set in the inspector)
 
 ![Example Setup](http://i.imgur.com/EPuAgZp.jpg)
 
