@@ -22,3 +22,4 @@
  - [MouseLook](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.MouseLook)
  - [MovementController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Movement)
  - [AnimController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.AnimController)
+ - [HeadBobber](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.HeadBobber)
