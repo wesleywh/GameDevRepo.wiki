@@ -5,6 +5,7 @@
  - [Rain AI Overview](#Overview)
  - [Root Object Setup](#Root)
  - [Shadow Object Setup](#Shadow)
+ - [Camera Object Setup](#Camera)
 
 ####Overview <a name="Overview"></a>
 This setup assumes a FPS player setup. You can position these how you see fit.
@@ -45,3 +46,12 @@ To get an example of what each of these scripts do be sure to look in the script
 For example setups and in-depth details about these scripts follow the links or look at the Script Docs.
 - [Animator Setup]()
 - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
+
+####Camera Object Setup <a name="Camera"></a>
+***
+
+![Camera Object Setup](http://i.imgur.com/lyAv3l8.jpg)
+
+For specific setups and how to use each script follow the links or look in the Scripts Docs.
+- [HeadBobber]()
+- [MouseLook]()
