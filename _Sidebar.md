@@ -20,3 +20,4 @@
  - [BreathingController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.BreathingController)
  - [Health](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Health)
  - [MouseLook](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.MouseLook)
+ - [MovementController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Movement)
