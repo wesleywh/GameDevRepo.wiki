@@ -5,4 +5,9 @@ Have an arms only object and the full body object as well. The full body will be
 The "arms" should be the root gameobject:
 
 ![Hierarchy](http://i.imgur.com/LOGppUM.jpg)
+
 ![Visual Setup](http://i.imgur.com/jQx4FLz.jpg)
+
+To make the shadow effect you need to go to the mesh renderer on the gameobject and select "Shadows Only".
+
+![Shadows Only](http://i.imgur.com/p2tqSUD.jpg)
