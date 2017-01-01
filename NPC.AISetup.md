@@ -5,6 +5,7 @@ This makes use of the Rain AI system. This will show you how to make use of my a
 
 ###Table of Contents
  [Rain AI Overview](#Overview)
+ - [Automatic Setup](#Automatic)
  - [Install Rain AI](#Install)
  - [Setup BasicMind](#Mind)
  - [Setup Memory](#Memory)
@@ -37,6 +38,17 @@ Now if your interested in a bit more these will also help you:
  - (Mecanim Start 02) [https://www.youtube.com/watch?v=b_4yMWWHyW0](https://www.youtube.com/watch?v=b_4yMWWHyW0)
 
 Once you have watched these a lot of the following setup will make a lot more sense. However, I do a lot more than what is just mentioned in these videos because these are "basic" and I'm setting things up a bit more advanced.
+
+####Automatic Setup <a name="Automatic"></a>
+***
+I have provided exported xml's that you can import to automatically setup your NPC. This still requires you to go through the Install process though. Inside the Rain AI folder of this git repo there are two folder called "Behavior Trees" and "NPC Setups". 
+
+To import the NPC Setup "EnemyNPC.xml" file first setup an AI on your NPC object. Then in the gear icon select Import XML.
+
+![](http://i.imgur.com/9W1NnZe.png)
+
+To Import the Behavior Tree XMLs click on "Open Behavior Editor" Under the mind ![](http://i.imgur.com/5hGGwyZ.jpg) settings. Then select "Create New Behavior Tree". There should be an "Import XML" button that appears. So name your behavior tree (when making it) the same as what you want to import (not required) as it keeps things consistent and less confusing.
+
 
 ####Install Rain AI <a name="Install"></a>
 ***
