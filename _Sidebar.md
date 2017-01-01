@@ -32,3 +32,4 @@
  - [SunShafts](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.SunShafts)
  - [VignetteAndChromaticAbberation](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.VignetteAndChromaticAberration)
  - [UISounds](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UISounds)
+ - [Quality Options](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.QualityOptions)
