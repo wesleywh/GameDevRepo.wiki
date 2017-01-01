@@ -4,4 +4,4 @@ Currently working on the documentation.
 
 ![Movement State](http://i.imgur.com/uy2zbjn.jpg)
 
-![Parameters](http://i.imgur.com/GhXHJyy.jpg)
+![Parameters](http://i.imgur.com/BFvNXx2.jpg)
