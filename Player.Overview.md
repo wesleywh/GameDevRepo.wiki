@@ -8,7 +8,7 @@ Custom Inventory System:
 
 Movement System:
 
-![Movement](http://i.giphy.com/YrwJ2dpd4xbXO.gif)
+![Movement](http://i.giphy.com/8Vr0HobqW43Ru.gif)
 
 Item Usage and Health System:
 
