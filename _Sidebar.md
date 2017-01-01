@@ -2,6 +2,7 @@
 
 ###Player Setup Docs
  [Player Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Player.Overview)
+ - [Object Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.ObjectSetup)
 
 ###NPC Docs
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
