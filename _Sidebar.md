@@ -37,3 +37,4 @@
  - [ExitGame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ExitGame)
  - [LoadOrSaveGame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.LoadOrSaveGame)
  - [DontDestroy](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.DontDestroy)
+ - [PlayerDeath](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.PlayerDeath)
