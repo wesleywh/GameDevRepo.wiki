@@ -1,7 +1,7 @@
 [Home](https://github.com/wesleywh/GameDevRepo/wiki)
 
 ###Player Setup Docs
- [Player Setup Overview]()
+ [Player Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Player.Overview)
 
 ###NPC Docs
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
