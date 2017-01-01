@@ -1,5 +1,9 @@
 ##Player - Animator Setup
 ***
+Parameters:
+
+![](http://i.imgur.com/Ph7JCjZ.jpg)
+
 Base Layer Setup:
 
 ![Base Layer Setup](http://i.imgur.com/bfZLFJo.jpg)
