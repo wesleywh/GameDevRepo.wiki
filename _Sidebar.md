@@ -26,4 +26,5 @@
  - [FlashLight](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Flashlight)
  - [CameraShake](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.CameraShake)
  - [CameraMotionBlur](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.CameraMotionBlur)
- - [Antialiasing]()
+ - [Antialiasing](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Antialiasing)
+ - [SunShafts]()
