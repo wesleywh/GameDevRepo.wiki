@@ -39,3 +39,4 @@
  - [DontDestroy](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.DontDestroy)
  - [PlayerDeath](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.PlayerDeath)
  - [UIHealthBarManager](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UIHealthBarManager)
+ - [IventoryText](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.InventoryText)
