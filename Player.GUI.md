@@ -82,7 +82,7 @@ The only script is used by GUI > Healthbar > Mask > RedBar
 
 - [UIHealthBarManager](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UIHealthBarManager)
 
-####Inventory 
+####Inventory <a name="Inventory"></a>
 ***
 
 **Tag**: UIInventory
@@ -99,4 +99,17 @@ However, the "icons" and "text" gameobjects must be setup like this exactly! The
 
 Read more about the script here:
 
-- [InventoryText]()
+- [InventoryText](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.InventoryText)
+
+####ObjectivesList <a name="Objectives"></a>
+***
+
+This gameobject only needs to have a blank UIText Component attached to it. This object should be enabled.
+
+####PopUpText<a name="Popup"></a>
+***
+
+This gameobject needs to have a blank UIText Component attached to it and the "SyncObjectivesList" script. This object should be enabled.
+
+Read about the "SyncObjectivesList" Script here:
+- [SyncObjectivesList]()
