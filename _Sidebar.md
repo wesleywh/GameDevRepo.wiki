@@ -42,3 +42,4 @@
  - [IventoryText](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.InventoryText)
  - [SyncObjectivesList](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.SyncObjectivesList)
  - [ReplaceText](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ReplaceText)
+ - [DisplayBasedOn](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.DisplayBasedOn)
