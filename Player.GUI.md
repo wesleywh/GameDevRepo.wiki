@@ -136,5 +136,5 @@ Conditionals: No Special Setup
    - Close Button: UIText Component, "ReplaceText" Script, "DisplayBasedOn" script
 
 Read more about these scripts here:
- - [ReplaceText]()
+ - [ReplaceText](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ReplaceText)
  - [DisplayBasedOn]()
