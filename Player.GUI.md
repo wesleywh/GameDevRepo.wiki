@@ -66,3 +66,18 @@ It uses the following scripts. Click the links for more information about each o
 - [PlayerDeath](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.PlayerDeath)
 
 ![](http://i.imgur.com/o2p9Rz8.jpg)
+
+####HealthBar<a name="Health"></a>
+***
+
+**Tag**: UIHealthbar
+
+**Layer**: UI
+
+Healthbar Hierarchy:
+
+![](http://i.imgur.com/FyuL2bA.jpg)
+
+The only script is used by GUI > Healthbar > Mask > RedBar
+
+- [UIHealthBarManager]()
