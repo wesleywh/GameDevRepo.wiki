@@ -1,5 +1,13 @@
 ##Scripts - DisplayBasedOn
 
+###What does this do?
+***
+Has this gameobjects UIText component mimic a target UIText components fill and alpha.
+
+###Who/What is this for?
+***
+Specifically for GUI > Conditionals > ScrollUI > Close Button and GUI > Conditionals > ScrollUI > Close Hint. However, this will work with any object containing a UIText component.
+
 ###Setup
 ***
 ![](http://i.imgur.com/7vZFXRn.jpg)
