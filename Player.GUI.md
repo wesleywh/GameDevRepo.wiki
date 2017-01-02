@@ -80,4 +80,23 @@ Healthbar Hierarchy:
 
 The only script is used by GUI > Healthbar > Mask > RedBar
 
-- [UIHealthBarManager]()
+- [UIHealthBarManager](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UIHealthBarManager)
+
+####Inventory 
+***
+
+**Tag**: UIInventory
+
+**Layer**: UI
+
+Hierarchy Setup:
+
+![](http://i.imgur.com/96HazoR.jpg)
+
+The GUI > Inventory > Box gameobject is simply where I design my UI box. This can be completely removed if you like and isn't required for anything.
+
+However, the "icons" and "text" gameobjects must be setup like this exactly! The "icons" and "text" gameobject are just holders. "icon1" - "icon5" all just have the UIImage component on them. "text1" - "text5" have a UIText and "InventoryText" Script on them. The inventory text's "Button To Show" should be set to the text number. So "text1" should have "Button To Show" set to "Inventory Slot 1" and 2 set to "Inventory Slot 2" etc.
+
+Read more about the script here:
+
+- [InventoryText]()
