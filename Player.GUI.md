@@ -137,4 +137,4 @@ Conditionals: No Special Setup
 
 Read more about these scripts here:
  - [ReplaceText](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ReplaceText)
- - [DisplayBasedOn]()
+ - [DisplayBasedOn](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.DisplayBasedOn)
