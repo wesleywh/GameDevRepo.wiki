@@ -1,5 +1,20 @@
 ##Player - GUI Setup
 ***
+<ul class="hList">
+  <li>
+    <a href="#click" class="menu">
+      <h2 class="menu-title">animals</h2>
+      <ul class="menu-dropdown">
+        <li>cat</li>
+        <li>dog</li>
+        <li>horse</li>
+        <li>cow</li>
+        <li>pig</li>
+      </ul>
+    </a>
+  </li>
+</ul>  
+
 This process is quite lengthy but when complete should have the following:
 
 - Main Menu
