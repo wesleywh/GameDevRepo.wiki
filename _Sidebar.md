@@ -40,3 +40,4 @@
  - [PlayerDeath](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.PlayerDeath)
  - [UIHealthBarManager](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UIHealthBarManager)
  - [IventoryText](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.InventoryText)
+ - [SyncObjectivesList](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.SyncObjectivesList)
