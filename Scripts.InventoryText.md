@@ -4,6 +4,8 @@
 ***
 This will display the UIText element if the inventory slot has something in it.
 
+![](http://i.imgur.com/Bg1C70o.png)
+
 ###Who/What is this for?
 ***
 This is for the GUI > Inventory > text > text# gameobject only.
