@@ -104,12 +104,37 @@ Read more about the script here:
 ####ObjectivesList <a name="Objectives"></a>
 ***
 
+**Tag**: ObjectivesList
+
+**Layer**: UI
+
 This gameobject only needs to have a blank UIText Component attached to it. This object should be enabled.
 
 ####PopUpText<a name="Popup"></a>
 ***
 
-This gameobject needs to have a blank UIText Component attached to it and the "SyncObjectivesList" script. This object should be enabled.
+**Tag**: PopUpText
+
+**Layer**: UI
+
+This gameobject needs to have a blank UIText Component attached to it and the "SyncObjectivesList" script. This object should be enabled. This object is used both to display the objectives list and additional action pop up text (called by other scripts).
 
 Read about the "SyncObjectivesList" Script here:
-- [SyncObjectivesList]()
+- [SyncObjectivesList](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.SyncObjectivesList)
+
+####Conditionals <a name="Conditional"></a>
+***
+Hierarchy Setup:
+
+![](http://i.imgur.com/RL4MBR9.jpg)
+
+Conditionals: No Special Setup
+ - ScrollUI: No Special Setup
+   - Scroll: UIImage (for paper scroll effects)
+   - Text: UIText component
+   - Close Hint: UIText Component, "DisplayBasedOn" script
+   - Close Button: UIText Component, "ReplaceText" Script, "DisplayBasedOn" script
+
+Read more about these scripts here:
+ - [ReplaceText]()
+ - [DisplayBasedOn]()
