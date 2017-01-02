@@ -1,5 +1,13 @@
 ##Scripts - UIHealthBarManager
 
+###What does this do?
+***
+This updates the "red" and "yellow" UI images based on the player's health. 
+
+###Who/What is this for?
+***
+This is for the GUI > Healthbar > Mask > RedBar gameobject only.
+
 ###Setup
 ***
 ![](http://i.imgur.com/WxkdWRM.jpg)
