@@ -47,4 +47,4 @@
  - [UISounds](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UISounds)
  - [VignetteAndChromaticAbberation](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.VignetteAndChromaticAberration)
  - [Weapon]()
- - [WeaponManager]()
+ - [WeaponManager](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.WeaponManager)
