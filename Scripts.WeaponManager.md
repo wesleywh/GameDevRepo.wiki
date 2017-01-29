@@ -10,7 +10,9 @@ This must be placed on the root gameobject of the player only. This will not fun
 
 ###Setup
 ***
+
 ![](http://i.imgur.com/t348xx4.png)
+
 Parameter | Type | Description
 ---- | ---- | ----
 Anim | Animator | The animator to send commands to and update the states
