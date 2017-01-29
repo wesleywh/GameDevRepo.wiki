@@ -16,7 +16,7 @@ This must be placed on the root gameobject of the player only. This will not fun
 Parameter | Type | Description
 ---- | ---- | ----
 Anim | Animator | The animator to send commands to and update the states
-Anim Controllers | Custom[] | A list of weapon types and the controller name to place into the "Anim" parameter as runtime when that weapon type is selected.
+Anim Controllers | Custom[] | A list of weapon types and the controller name to place into the "Anim" parameter as runtime when that weapon type is selected. (NOTE: These Animator Controllers MUST be place in the "Resources" folder at the root of your Unity project!)
 Kick Point | MouseLook | The mouselook script to manipulate the Y axis of to simulate a weapon kick when the weapon is fired.
 Equipped Weapon | bool | (Debugging Only). The player currently has a weapon equipped or not.
 Weapon Selection | Custom[] | Dictionary of weapons. Give a weapon name (This must match in "Weapon" script.), Weapon Gameobject held by the player(simply turns this object on or off), and the weapon type (Use to switch the animator at runtime.)
