@@ -25,7 +25,7 @@
  - [CameraShake](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.CameraShake)
  - [DontDestroy](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.DontDestroy)
  - [DisplayBasedOn](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.DisplayBasedOn)
- - [DroppedWeapon]()
+ - [DroppedWeapon](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.DroppedWeapon)
  - [ExitGame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ExitGame)
  - [FlashLight](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Flashlight)
  - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame) 
