@@ -11,6 +11,7 @@ root GameManager object or root GUI object.
 ###Setup
 ***
 ![](http://i.imgur.com/RnXiL2R.jpg)
+
 Parameter | Type | Description
 ---- | ---- | ----
 Is Game Manager | bool | To mark this as a GameManager or GUI object.
