@@ -40,7 +40,7 @@
  - [QualityOptions](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.QualityOptions)
  - [ReassignButton](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ReassignButton)
  - [ReplaceText](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ReplaceText)
- - [SmokeTrail]()
+ - [SmokeTrail](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.SmokeTrail)
  - [SunShafts](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.SunShafts)
  - [SyncObjectivesList](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.SyncObjectivesList)
  - [UIHealthBarManager](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UIHealthBarManager)
