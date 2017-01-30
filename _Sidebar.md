@@ -29,7 +29,7 @@
  - [ExitGame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.ExitGame)
  - [FlashLight](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Flashlight)
  - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame) 
- - [GunManager]()
+ - [GunManager](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.GunManager)
  - [Health](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Health)
  - [HeadBobber](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.HeadBobber) 
  - [IventoryText](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.InventoryText)
