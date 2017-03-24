@@ -1,9 +1,9 @@
-##NPC - AI Setup
+## NPC - AI Setup
 ***
 This makes use of the Rain AI system. This will show you how to make use of my already made AI behavior trees to setup a fully functional AI system. The animations will not work if your animator behavior tree doesn't have the correct variables setup in the correct way.
 ***
 
-###Table of Contents
+### Table of Contents
  [Rain AI Overview](#Overview)
  - [Automatic Setup](#Automatic)
  - [Install Rain AI](#Install)
@@ -14,7 +14,7 @@ This makes use of the Rain AI system. This will show you how to make use of my a
  - [Setup BasicNavigator](#Navigator)
  - [Setup BasicSenses](#Senses)
 
-####Rain AI Overview <a name="Overview"></a>
+#### Rain AI Overview <a name="Overview"></a>
 ***
 Rain AI is a Unity Package that will allow you to build AI behavior trees with a nice GUI screen. This requires little to no code experience to complete So that's really nice.
 Rain AI can be found on the Unity Asset Store and its free!:
@@ -39,7 +39,7 @@ Now if your interested in a bit more these will also help you:
 
 Once you have watched these a lot of the following setup will make a lot more sense. However, I do a lot more than what is just mentioned in these videos because these are "basic" and I'm setting things up a bit more advanced.
 
-####Automatic Setup <a name="Automatic"></a>
+#### Automatic Setup <a name="Automatic"></a>
 ***
 I have provided exported xml's that you can import to automatically setup your NPC. This still requires you to go through the Install process though. Inside the Rain AI folder of this git repo there are two folder called "Behavior Trees" and "NPC Setups". 
 
@@ -50,7 +50,7 @@ To import the NPC Setup "EnemyNPC.xml" file first setup an AI on your NPC object
 To Import the Behavior Tree XMLs click on "Open Behavior Editor" Under the mind ![](http://i.imgur.com/5hGGwyZ.jpg) settings. Then select "Create New Behavior Tree". There should be an "Import XML" button that appears. So name your behavior tree (when making it) the same as what you want to import (not required) as it keeps things consistent and less confusing.
 
 
-####Install Rain AI <a name="Install"></a>
+#### Install Rain AI <a name="Install"></a>
 ***
 1. Download the package from the Unity asset store using the unity editor. 
 2. Import
@@ -66,7 +66,7 @@ To Import the Behavior Tree XMLs click on "Open Behavior Editor" Under the mind 
 6. Open the "RAIN" tab and select Create New > Entity
  - This will add an "Entity" object to your player
 
-####Setup BasicMind <a name="Mind"></a>
+#### Setup BasicMind <a name="Mind"></a>
 ***
 1. On your NPC Object Select the "AI" game object.
 2. If not already selected, select the head picture.
@@ -76,7 +76,7 @@ To Import the Behavior Tree XMLs click on "Open Behavior Editor" Under the mind 
 
 ![Basic Mind Setup](http://i.imgur.com/HJ02ssB.png)
 
-####Setup BasicMemory<a name="Memory"></a>
+#### Setup BasicMemory<a name="Memory"></a>
 ***
 1. Select the AI object
 2. Select the light bulb picture
@@ -84,7 +84,7 @@ To Import the Behavior Tree XMLs click on "Open Behavior Editor" Under the mind 
 
 ![Basic Memory Setup](http://i.imgur.com/16yaW19.jpg)
 
-####Setup MecanimMotor <a name="Motor"></a>
+#### Setup MecanimMotor <a name="Motor"></a>
 ***
 1. Select AI Object
 2. Select the feet icon
@@ -92,7 +92,7 @@ To Import the Behavior Tree XMLs click on "Open Behavior Editor" Under the mind 
 
 ![Mecanim Motor Setup](http://i.imgur.com/0xcZWyQ.jpg)
 
-####Setup MecanimAnimator <a name="Animator"></a>
+#### Setup MecanimAnimator <a name="Animator"></a>
 ***
 1. Select AI Object
 2. Select the running man icon
@@ -100,11 +100,11 @@ To Import the Behavior Tree XMLs click on "Open Behavior Editor" Under the mind 
 
 ![Mecanim Animator Setup](http://i.imgur.com/WEcmqZY.jpg)
 
-####Setup BasicNavigator <a name="Navigator"></a>
+#### Setup BasicNavigator <a name="Navigator"></a>
 ***
 Nothing is changed here. The defaults will be fine.
 
-####Setup BasicSenses <a name="Senses"></a>
+#### Setup BasicSenses <a name="Senses"></a>
 ***
 1. Select AI Object
 2. Select the Eye Icon
