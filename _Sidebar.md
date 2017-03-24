@@ -1,22 +1,22 @@
 [Home](https://github.com/wesleywh/GameDevRepo/wiki)
 
-###Player Setup Docs
+### Player Setup Docs
  [Player Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Player.Overview)
  - [Object Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.ObjectSetup)
  - [Animator Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.AnimatorSetup)
  - [GUI Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.GUI)
 
-###NPC Docs
+### NPC Docs
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
  - [AI Setup](https://github.com/wesleywh/GameDevRepo/wiki/NPC.AISetup)
  - [Animator Setup](https://github.com/wesleywh/GameDevRepo/wiki/NPC.AnimatorSetup)
  - [NPC Object Setup](https://github.com/wesleywh/GameDevRepo/wiki/NPC.ObjectSetup)
 
-###Patch System Docs
+### Patch System Docs
  [Patch System Overview](https://github.com/wesleywh/GameDevRepo/wiki/Patch-System)
  - [API] (https://github.com/wesleywh/GameDevRepo/wiki/Patch-System-API)
 
-###Scripts Docs
+### Scripts Docs
  [Script Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Overview)
  - [AnimController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.AnimController)
  - [Antialiasing](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Antialiasing)
