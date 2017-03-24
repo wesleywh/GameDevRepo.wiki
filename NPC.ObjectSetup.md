@@ -1,4 +1,4 @@
-##NPC - Object Setup
+## NPC - Object Setup
 ***
 This setup is very easy, only requiring really one script. Add the following components to the root of your NPC gameobject:
 
