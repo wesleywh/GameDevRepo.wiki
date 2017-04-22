@@ -18,3 +18,6 @@ pickupTag | Tag of the object allowed to interact with this item
 pickupString | String to display on target GUI. "**<ACTION>**" will always be replaced with your target input based on your selection from "**ReplaceActionWith**" Parameter.
 uiTextTag | The target GUI element that you will be displaying your "**pickupString**" parameter
 replaceActionWith | The key binding that you want to replace the text "<ACTION>" in your "pickupString" parameter.
+
+![](http://i.imgur.com/sibjRwh.png)
+![](http://i.imgur.com/BAE7EKN.png)
