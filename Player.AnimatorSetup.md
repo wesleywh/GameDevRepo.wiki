@@ -1,5 +1,5 @@
 (Out of date as of 1/28/2017)
-##Player - Animator Setup
+## Player - Animator Setup
 ***
 1. Download the "Player_Arms" & "Player_Anim" controllers found in "Anim Controller" folder of this repo.
 2. Make a folder called "Anim Controllers" in your Unity project
