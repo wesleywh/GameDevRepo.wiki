@@ -1,13 +1,13 @@
-###Player - Object Setup
+### Player - Object Setup
 ***
 
-###Table of Contents
+### Table of Contents
  - [Overview](#Overview)
  - [Root Object Setup](#Root)
  - [Shadow Object Setup](#Shadow)
  - [Camera Object Setup](#Camera)
 
-####Overview <a name="Overview"></a>
+#### Overview <a name="Overview"></a>
 ***
 This setup assumes a FPS player setup. You can position these how you see fit.
 Have an arms only object and the full body object as well. The full body will be the "shadow" but the arms will be visible.
@@ -25,7 +25,7 @@ To make the shadow effect you need to go to the mesh renderer on the gameobject 
 
 ![Shadows Only](http://i.imgur.com/p2tqSUD.jpg)
 
-####Root Object Setup <a name="Root"></a>
+#### Root Object Setup <a name="Root"></a>
 ***
 **Tag**: Player
 
@@ -42,7 +42,7 @@ To get an example of what each of these scripts do be sure to look in the script
 - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
 - [AnimController](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.AnimController)
 
-####Shadow Object Setup <a name="Shadow"></a>
+#### Shadow Object Setup <a name="Shadow"></a>
 ***
 ![Shadow Setup](http://i.imgur.com/g2fqiMv.jpg)
 
@@ -50,7 +50,7 @@ For example setups and in-depth details about these scripts follow the links or 
 - [Animator Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.AnimatorSetup)
 - [FootStepKeyFrame](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.FootStepKeyFrame)
 
-####Camera Object Setup <a name="Camera"></a>
+#### Camera Object Setup <a name="Camera"></a>
 ***
 Camera Hierarchy
 
