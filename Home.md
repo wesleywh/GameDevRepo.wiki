@@ -2,6 +2,10 @@
 
 Please note that this wiki documentation is not done and is currently a work in progress.
 
+First of all welcome! I'm a single developer currently working on a project that I hope to release to steam in the near future. So I know how hard it is to find quality scripts/documentation. These are many of my scripts that I have written for my game that I hope will benefit anyone in need of them. Everything here I try to keep 100% free to the public. That means you can take these and use them commercially if you would like. I don't require you to quote me or link to here but I do appreciate mentions thrown my way (helps to keep the moral up). 
+
+I have tried to break down the documentation in a way that will be easy to follow. Again since I am only a single person updating this content is a long process so please be patient. Enjoy!
+
 ### Player
 ***
 Before using any prefabs make sure that all the scripts are in your project describe below otherwise manual moving of all of these scripts will be required.
