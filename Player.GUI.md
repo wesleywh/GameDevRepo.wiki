@@ -1,4 +1,4 @@
-##Player - GUI Setup
+## Player - GUI Setup
 ***
 This process is quite lengthy but when complete should have the following:
 
@@ -22,7 +22,7 @@ GUI Mouse Options & Load Game:
 
 ![](http://i.giphy.com/rgcP1IA8WtKr6.gif)
 
-###Table of Contents
+### Table of Contents
 - [Hierarchy Setup](#Object)
   - [Root Object Setup(GUI)](#GUI)
   - [HealthBar](#Health)
@@ -37,7 +37,7 @@ GUI Mouse Options & Load Game:
   - [PlayerDeathScreen](#PlayerDeadScreen)
   - [QuitScreen](#Quit)
 
-####Hierarchy Setup <a name="Object"></a>
+#### Hierarchy Setup <a name="Object"></a>
 ***
 1. Open the Prefabs > Core folder
 2. Make a prefabs/assets folder in your Unity project
@@ -48,7 +48,7 @@ If done correctly you should have a prefab with a bunch of broken links but its 
 
 ![](http://i.imgur.com/Ms3rHlk.jpg)
 
-####Root Object Setup(GUI) <a name="GUI"></a>
+#### Root Object Setup(GUI) <a name="GUI"></a>
 ***
 Important notes about this object:
 
@@ -67,7 +67,7 @@ It uses the following scripts. Click the links for more information about each o
 
 ![](http://i.imgur.com/o2p9Rz8.jpg)
 
-####HealthBar<a name="Health"></a>
+#### HealthBar<a name="Health"></a>
 ***
 
 **Tag**: UIHealthbar
@@ -82,7 +82,7 @@ The only script is used by GUI > Healthbar > Mask > RedBar
 
 - [UIHealthBarManager](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UIHealthBarManager)
 
-####Inventory <a name="Inventory"></a>
+#### Inventory <a name="Inventory"></a>
 ***
 
 **Tag**: UIInventory
@@ -101,7 +101,7 @@ Read more about the script here:
 
 - [InventoryText](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.InventoryText)
 
-####ObjectivesList <a name="Objectives"></a>
+#### ObjectivesList <a name="Objectives"></a>
 ***
 
 **Tag**: ObjectivesList
@@ -110,7 +110,7 @@ Read more about the script here:
 
 This gameobject only needs to have a blank UIText Component attached to it. This object should be enabled.
 
-####PopUpText<a name="Popup"></a>
+#### PopUpText<a name="Popup"></a>
 ***
 
 **Tag**: PopUpText
@@ -122,7 +122,7 @@ This gameobject needs to have a blank UIText Component attached to it and the "S
 Read about the "SyncObjectivesList" Script here:
 - [SyncObjectivesList](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.SyncObjectivesList)
 
-####Conditionals <a name="Conditional"></a>
+#### Conditionals <a name="Conditional"></a>
 ***
 Hierarchy Setup:
 
