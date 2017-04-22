@@ -51,5 +51,5 @@
  - [UIHealthBarManager](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UIHealthBarManager)
  - [UISounds](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UISounds)
  - [VignetteAndChromaticAbberation](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.VignetteAndChromaticAberration)
- - [Weapon](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Weapon)
- - [WeaponManager](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.WeaponManager)
+ - [Weapon - Legacy](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Weapon)
+ - [Weapon Manager](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponManager)
