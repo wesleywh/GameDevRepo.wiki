@@ -52,4 +52,5 @@
  - [UISounds](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.UISounds)
  - [VignetteAndChromaticAbberation](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.VignetteAndChromaticAberration)
  - [Weapon - Legacy](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Weapon)
+ - [Weapon Item](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponItem)
  - [Weapon Manager](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponManager)
