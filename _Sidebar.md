@@ -5,6 +5,10 @@
  - [Object Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.ObjectSetup)
  - [Animator Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.AnimatorSetup)
  - [GUI Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.GUI)
+ - [Weapon System]()
+    - [Weapon Manager]()
+    - [Weapon Item]()
+    - [Weapon]()
 
 ### NPC Docs
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
