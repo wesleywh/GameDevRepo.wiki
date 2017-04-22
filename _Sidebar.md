@@ -9,7 +9,7 @@
     - [Weapon Manager](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponManager)
     - [Weapon Item](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponItem)
     - [Weapon]()
-    - [GUI]()
+    - [GUI](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponGUI)
 
 ### NPC Docs
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
