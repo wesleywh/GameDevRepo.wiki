@@ -9,6 +9,7 @@
     - [Weapon Manager]()
     - [Weapon Item]()
     - [Weapon]()
+    - [GUI]()
 
 ### NPC Docs
  [NPC System Overview](https://github.com/wesleywh/GameDevRepo/wiki/NPC.SystemOverview)
