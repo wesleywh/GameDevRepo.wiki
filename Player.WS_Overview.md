@@ -1,4 +1,4 @@
-## Player Weapon System
+## Player Weapon System Overview & Setup
 
 ***
 
@@ -16,3 +16,21 @@ This system is used to allow you to customize weapons to you're needs. It contai
     - Decals/Visuals
     - Sound effects (Equip, Drop, Fire, Switch, etc.)
     - More...
+
+### Weapon System Setup
+
+***
+
+In order to get running with this system you will need to have access to the following scripts:
+
+  - WeaponManagerNew
+  - WeaponNew
+  - WeaponItem
+
+Setup you're player hierarchy like the following:
+
+![](http://i.imgur.com/NqqWYHV.png)
+
+In your GUI Object add an empty gameobject that will contain all of your GUI elements for the weapon system like the following:
+
+![](http://i.imgur.com/U16aiFy.png)
