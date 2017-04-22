@@ -14,7 +14,7 @@
 
 ### Patch System Docs
  [Patch System Overview](https://github.com/wesleywh/GameDevRepo/wiki/Patch-System)
- - [API] (https://github.com/wesleywh/GameDevRepo/wiki/Patch-System-API)
+ - [API](https://github.com/wesleywh/GameDevRepo/wiki/Patch-System-API)
 
 ### Scripts Docs
  [Script Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Scripts.Overview)
