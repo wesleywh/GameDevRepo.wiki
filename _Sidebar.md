@@ -7,7 +7,7 @@
  - [GUI Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.GUI)
  - [Weapon System Overview & Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.WS_Overview)
     - [Weapon Manager](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponManager)
-    - [Weapon Item]()
+    - [Weapon Item](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponItem)
     - [Weapon]()
     - [GUI]()
 
