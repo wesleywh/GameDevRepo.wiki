@@ -27,10 +27,15 @@ In order to get running with this system you will need to have access to the fol
   - WeaponNew
   - WeaponItem
 
+#### Player Setup
 Setup you're player hierarchy like the following:
 
 ![](http://i.imgur.com/NqqWYHV.png)
 
+  
+#### GUI Setup
 In your GUI Object add an empty gameobject that will contain all of your GUI elements for the weapon system like the following:
 
 ![](http://i.imgur.com/U16aiFy.png)
+
+Now that your hierarchies are setup read more about the specifics of how to use each of the scripts.
