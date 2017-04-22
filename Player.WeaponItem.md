@@ -4,6 +4,8 @@
 
 Settings for an item that represents a particular weapon or ammo. This items will be destroyed on successful pickup and will add the weapon/ammo to the players arsenal.
 
+Note: This is used in combination with Floating Image script to make its more visual to the player.
+
 ![](http://i.imgur.com/mb5LSFg.png)
 
 Parameter | Description
