@@ -6,7 +6,7 @@
  - [Animator Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.AnimatorSetup)
  - [GUI Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.GUI)
  - [Weapon System](https://github.com/wesleywh/GameDevRepo/wiki/Player.WS_Overview)
-    - [Weapon Manager]()
+    - [Weapon Manager](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponManager)
     - [Weapon Item]()
     - [Weapon]()
     - [GUI]()
