@@ -8,7 +8,7 @@
  - [Weapon System Overview & Setup](https://github.com/wesleywh/GameDevRepo/wiki/Player.WS_Overview)
     - [Weapon Manager](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponManager)
     - [Weapon Item](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponItem)
-    - [Weapon]()
+    - [Weapon](https://github.com/wesleywh/GameDevRepo/wiki/Player.Weapon)
     - [GUI](https://github.com/wesleywh/GameDevRepo/wiki/Player.WeaponGUI)
 
 ### NPC Docs
