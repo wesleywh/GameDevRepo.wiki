@@ -1,14 +1,14 @@
-##Scripts - Movement
+## Scripts - Movement
 
-###What does this do?
+### What does this do?
 ***
 Allows a player object to move around based on keyboard/controller input. Will play animations on Animators.
 
-###Who/What is this for?
+### Who/What is this for?
 ***
 This is for the player object only.
 
-###Setup
+### Setup
 ***
 Example Movement Controller Setup:
 
