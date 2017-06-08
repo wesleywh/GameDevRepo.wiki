@@ -1,5 +1,11 @@
 ## Scripts - Movement
 
+### Requirements
+Now requires that you make use of the "RainDropEffect" scripts that can be found here:
+* https://github.com/EdoFrank/RainDropEffect
+or 
+* https://www.assetstore.unity3d.com/en/#!/content/59986
+
 ### What does this do?
 ***
 Allows a player object to move around based on keyboard/controller input. Will play animations on Animators.
