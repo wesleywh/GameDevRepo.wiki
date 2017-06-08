@@ -6,6 +6,8 @@ Now requires that you make use of the "RainDropEffect" scripts that can be found
 or 
 * https://www.assetstore.unity3d.com/en/#!/content/59986
 
+Both of the above are free.
+
 ### What does this do?
 ***
 Allows a player object to move around based on keyboard/controller input. Will play animations on Animators.
