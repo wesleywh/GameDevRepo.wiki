@@ -21,6 +21,7 @@ This is for the player object only.
 Example Movement Controller Setup:
 
 ![Movement controller Setup Example](http://i.imgur.com/o5Dp8u4.jpg)
+![](http://imgur.com/n5txmx1)
 
 Parameter | Type | Description
 ---- | ---- | ----
