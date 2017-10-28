@@ -4,7 +4,6 @@ Here are a list of tools that I have been using that are free and awesome:
  - Paint.net 
  - Paint.net - [Normal Map plugin](https://forums.getpaint.net/topic/17010-normalmapplus-v10/)
  - Paint.net - [Alpha Map Plugin](https://forums.getpaint.net/topic/1854-alpha-mask-import-plugin-20/)
- - Paint.net - [BMP To Raw (For Heightmaps)](http://www.softpedia.com/get/Multimedia/Graphic/Image-Convertors/BMP2RAW-Converter.shtml#download)
  - [MakeHuman](http://www.makehuman.org/)
  - [Free Game Assets](https://opengameart.org/) 
  - [Free Icons](http://game-icons.net/tags/building.html)
