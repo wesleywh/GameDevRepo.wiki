@@ -1,5 +1,5 @@
 [Home](https://github.com/wesleywh/GameDevRepo/wiki)
-- [Helpful Tools]()
+- [Helpful Tools](https://github.com/wesleywh/GameDevRepo/wiki/HelpfulTools)
 
 ### Player Setup Docs
  [Player Setup Overview](https://github.com/wesleywh/GameDevRepo/wiki/Player.Overview)
