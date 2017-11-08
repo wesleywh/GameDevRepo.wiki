@@ -1,7 +1,7 @@
 Here are a list of tools that I have been using that are free and awesome:
 
  - [Lux](https://github.com/larsbertram69/Lux)
- - Paint.net 
+ - [Paint.net](https://www.getpaint.net/) 
  - Paint.net - [Normal Map plugin](https://forums.getpaint.net/topic/17010-normalmapplus-v10/)
  - Paint.net - [Alpha Map Plugin](https://forums.getpaint.net/topic/1854-alpha-mask-import-plugin-20/)
  - Paint.net - [Blend Seems](https://forums.getpaint.net/topic/106712-blend-seams-for-smoothing-out-pesky-seams-on-textures/)
