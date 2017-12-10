@@ -16,3 +16,4 @@ Here are a list of tools that I have been using that are free and awesome:
  - [VFX & Flipbooks](https://labs.unity.com/article/free-vfx-image-sequences-flipbooks)
  - [Free Music](http://freemusicarchive.org/)
  - [Realistic Lighting System](https://github.com/SlightlyMad/VolumetricLights)
+ - [Free AI Behavior Tree Creator](https://www.assetstore.unity3d.com/en/#!/content/74816)
