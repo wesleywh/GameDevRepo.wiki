@@ -1,3 +1,5 @@
+Documentation Is Slowly getting moved to this page: https://wesleywh.github.io/GameDevRepo/
+
 #### This is a wiki that will help you setup and use all of the code located here in this github repository. If nothing else it will give you great ideas on how you might be able to implement this for yourself.
 
 Please note that this wiki documentation is not done and is currently a work in progress.
