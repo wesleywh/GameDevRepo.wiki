@@ -17,3 +17,5 @@ Here are a list of tools that I have been using that are free and awesome:
  - [Free Music](http://freemusicarchive.org/)
  - [Realistic Lighting System](https://github.com/SlightlyMad/VolumetricLights)
  - [Free AI Behavior Tree Creator](https://www.assetstore.unity3d.com/en/#!/content/74816)
+ - [Materialize - Generates height, normal maps, etc from photo](http://www.boundingboxsoftware.com/materialize/index.php)
+ - [MeshRoom - 3D models from photos](https://alicevision.github.io/#meshroom)
